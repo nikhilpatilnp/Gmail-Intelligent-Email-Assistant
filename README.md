@@ -417,8 +417,8 @@ Through this project, I gained practical experience with:
 
 AI/ML and Agentic AI Project
 
-GitHub: [Add your GitHub profile URL]
+GitHub: [https://github.com/nikhilpatilnp]
 
-Project Repository: [Add repository URL after publishing]
+Project Repository: [https://github.com/nikhilpatilnp/Gmail-Intelligent-Email-Assistant]
 
 ---
