@@ -1,0 +1,77 @@
+
+# ==========================================
+# Gmail Intelligent Email Assistant
+# Python 3.11.9
+# ==========================================
+
+# ------------------------------------------
+# 1. Gmail API and OAuth 2.0 Authentication
+# ------------------------------------------
+
+# Official Google API client for Gmail REST API
+google-api-python-client
+
+# Google authentication and OAuth 2.0 support
+google-auth-httplib2
+google-auth-oauthlib
+
+
+# ------------------------------------------
+# 2. Environment and Configuration
+# ------------------------------------------
+
+# Load environment variables from .env files
+python-dotenv
+
+
+# ------------------------------------------
+# 3. AI and Agent Orchestration
+# ------------------------------------------
+
+# Build stateful AI agent workflows
+langgraph
+
+# Communicate with locally running Ollama models
+requests
+
+
+# ------------------------------------------
+# 4. Data Validation and Database
+# ------------------------------------------
+
+# Validate email data and application schemas
+pydantic
+
+# Database ORM for local SQLite storage
+sqlalchemy
+
+
+# ------------------------------------------
+# 5. Backend API
+# ------------------------------------------
+
+# Build REST API endpoints
+fastapi
+
+# Run the FastAPI application
+uvicorn
+
+
+# ------------------------------------------
+# 6. Frontend Dashboard
+# ------------------------------------------
+
+# Build the interactive email assistant dashboard
+streamlit
+
+
+# ------------------------------------------
+# 7. Testing
+# ------------------------------------------
+
+# Python testing framework
+pytest
+
+#Ollama integration package
+
+langchain-ollama

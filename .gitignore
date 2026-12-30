@@ -1,0 +1,23 @@
+
+# Python virtual environment
+venv/
+
+# Google OAuth credentials and tokens
+credentials.json
+token.json
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database
+data/*.db
+
+# Application logs
+logs/*.log
+
+# Test cache
+.pytest_cache/
